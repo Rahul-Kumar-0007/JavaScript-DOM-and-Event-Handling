@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #25253b;
+}
+
+/* Header */
+
+header {
+    padding: 20px 5%;
+    border-bottom: 1px solid #ddd;
+}
+
+header h2 {
+    font-size: 24px;
+}
+
+header p {
+    color: #777;
+    margin-top: 6px;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.container h1 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+/* Task Image */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    cursor: pointer;
+    overflow: hidden;
+    background: #222;
+}
+
+.video-container img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.video-container:hover img {
+    opacity: 0.8;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+/* Instruction Text */
+
+.instruction {
+    margin: 25px auto 45px;
+    font-size: 30px;
+    line-height: 1.4;
+    color: #222;
+}
+
+.instruction span {
+    color: #4b8753;
+}
+
+/* Task List */
+
+.tasks {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.tasks h2 {
+    margin-bottom: 15px;
+}
+
+.tasks ul {
+    padding-left: 25px;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* Video Modal */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 100;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.video-box {
+    width: 100%;
+    max-width: 850px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.video-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.video-header button {
+    width: 35px;
+    height: 35px;
+    font-size: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Animated Demo Screen */
+
+.demo-screen {
+    min-height: 330px;
+    background: white;
+    border: 8px solid #222;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.demo-screen h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.colors {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.color {
+    width: 80px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.greeting {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.greeting button {
+    padding: 8px 18px;
+    border: 1px solid #bbb;
+    cursor: pointer;
+}
+
+#demoCaption {
+    margin-top: 20px;
+    color: #666;
+}
+
+/* Video Controls */
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.controls button {
+    padding: 9px 15px;
+    background: #25253b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.controls input {
+    flex: 1;
+    cursor: pointer;
+}
+
+.controls span {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    header h2 {
+        font-size: 19px;
+    }
+
+    .container h1 {
+        font-size: 25px;
+    }
+
+    .instruction {
+        font-size: 22px;
+    }
+
+    .tasks ul {
+        font-size: 15px;
+    }
+
+    .colors {
+        gap: 8px;
+    }
+
+    .color {
+        width: 65px;
+        height: 50px;
+    }
+
+    .controls {
+        flex-wrap: wrap;
+    }
+
+    .controls input {
+        flex-basis: 100%;
+    }
+}
