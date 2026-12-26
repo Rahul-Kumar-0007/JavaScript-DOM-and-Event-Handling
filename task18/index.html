@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript DOM and Event Handling</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>JavaScript DOM and Event Handling</h2>
+        <p>Complete and understand your task.</p>
+    </header>
+
+    <main class="container">
+
+        <h1>Task: JavaScript DOM and Event Handling</h1>
+
+        <!-- Clickable Task Image -->
+        <div class="video-container" id="openVideo">
+            <img src="assets/task-preview.jpg"
+                 alt="DOM and Event Handling Task">
+
+            <div class="play-button">▶</div>
+        </div>
+
+        <h2 class="instruction">
+            <span>Click the image above to watch the video</span>
+            and understand the Task.
+        </h2>
+
+        <!-- Task Instructions -->
+        <section class="tasks">
+            <h2>Tasks:</h2>
+
+            <ul>
+                <li>Create an HTML file.</li>
+                <li>Display Hello heading initially.</li>
+                <li>Create four boxes: Red, Blue, Green and Yellow.</li>
+                <li>Create an input field for user's name.</li>
+                <li>Create a Greet button.</li>
+                <li>Change the heading to Hello, [name].</li>
+                <li>Change the clicked box background to its respective colour.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Video Player Modal -->
+    <div class="modal" id="videoModal">
+
+        <div class="video-box">
+
+            <div class="video-header">
+                <h3>Task Video - 20 Seconds</h3>
+                <button id="closeVideo">×</button>
+            </div>
+
+            <div class="demo-screen">
+
+                <h2 id="demoHeading">Hello</h2>
+
+                <div class="colors">
+                    <div class="color red" data-color="red">Red</div>
+                    <div class="color blue" data-color="blue">Blue</div>
+                    <div class="color green" data-color="green">Green</div>
+                    <div class="color yellow" data-color="yellow">Yellow</div>
+                </div>
+
+                <div class="SearchBox">
+                    <input
+                    type="Search"
+                    id="Searchinput"
+                    placeholder="Enter name">
+                    <button>Greet</button>
+                </div>
+
+                <p id="demoCaption">
+                    Welcome to DOM and Event Handling.
+                </p>
+
+            </div>
+
+            <div class="controls">
+                <button id="playPause">Ⅱ Pause</button>
+
+                <input type="range" id="progress"
+                       min="0" max="20" value="0" step="0.1">
+
+                <span id="time">0:00 / 0:20</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
